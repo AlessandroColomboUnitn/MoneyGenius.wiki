@@ -9,7 +9,7 @@ Alessandro Colombo(AlessandroColomboUnitn), Mattia Guerzoni(mguerzoni), Mattia R
 # **Sprint Goal** 
 Implementazione delle principali funzionalità nella sezione utente singolo. Alla fine di questo sprint l'utente potrà: loggarsi al servizio, impostare il budget mensile, registrare le uscite, creare ed eliminare categorie, assegnare le categorie alle uscite, assegnare parte del budget ad una categoria, visualizzare il budget speso e il budget rimanente (sia totale che per categoria).
 
-[Sprint Backlog] (https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
 
 # **Definition of Done**
 Una user story verrà considerata "done" se rispetterà i seguenti canoni:
