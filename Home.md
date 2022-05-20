@@ -1,7 +1,7 @@
 # **Project Idea**
 La nostra idea è un servizio che consente a un utente di poter registrare, monitorare e tenere traccia delle proprie uscite monetarie con l’obiettivo di risparmiare. Questo è possibile tramite l’impostazione iniziale di un budget mensile che l’utente prevede di non sforare. L’utente potrà creare delle categorie di spesa (es. trasporti, sport, altro) a cui assegnare una parte del budget. L’applicazione in più è pensata per gruppi di persone che vogliono poter condividere le spese comuni (es. sapone, sale, abbonamento a Netflix). Sarà quindi possibile registrare spese di gruppo, che il sistema autonomamente dividerà tra i partecipanti. 
 Il sistema genererà dei resoconti mensili in modo da fornire all’utente un quadro generale delle proprie spese. Inoltre, basandosi sulle spese effettuate dall’inizio del mese verrà data una previsione sul totale speso a fine mese. 
-Alcune funzionalità extra che fornirà il servizio sono una bacheca in cui ogni utente può **affiggere** una nota da mostrare al resto del gruppo e un’area dedicata alla ripartizione dei lavori domestici (che il gruppo deve impostare).
+Alcune funzionalità extra che fornirà il servizio sono una bacheca in cui ogni utente può affiggere una nota da mostrare al resto del gruppo e un’area dedicata alla ripartizione dei lavori domestici (che il gruppo deve impostare).
 
 # **Team Members**
 Alessandro Colombo(AlessandroColomboUnitn), Mattia Guerzoni(mguerzoni), Mattia Rampazzo(mattia-rampazzo)
