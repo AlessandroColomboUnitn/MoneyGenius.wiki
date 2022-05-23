@@ -30,7 +30,7 @@ Una user story verrà considerata "done" se rispetterà i seguenti canoni:
 - Il codice è stato integrato nel branch principale della repository GitHub.
 
 ## Product Backlog
-[Product Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
+[Product Backlog](https://docs.google.com/document/d/e/2PACX-1vS32Nsj-cN9a5ei1sRcbKPc0ogD7BvuCtT2lVrv4O6I_2fSYLPS5rq_pYZWb_qWODuNCr2ma6JTJDEk/pub)
 
 # Sezione Sprint #1
 ## **Sprint Goal** 
