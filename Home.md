@@ -11,6 +11,12 @@ Implementazione delle principali funzionalità nella sezione utente singolo. All
 
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
 
+[Testing Table](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
+
+[Apiary documentation](https://alessandrocolombounitn.docs.apiary.io/#reference)
+
+[Test]
+
 # **Definition of Done**
 Una user story verrà considerata "done" se rispetterà i seguenti canoni:
 - Sono soddisfatti i criteri di accettazione della user story
