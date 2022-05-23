@@ -1,4 +1,4 @@
-# Sezione Introduttiva
+# **Sezione Introduttiva**
 ##  **Project Idea**
 MoneyGenius è un servizio che consente a un utente di poter registrare, monitorare e tenere traccia delle proprie uscite monetarie con l’obiettivo di risparmiare. Questo è possibile tramite l’impostazione iniziale di un budget mensile che l’utente prevede di non sforare. L’utente potrà creare delle categorie di spesa (es. trasporti, sport, altro) a cui assegnare una parte del budget. L’applicazione in più è pensata per gruppi di persone che vogliono poter condividere le spese comuni (es. sapone, sale, abbonamento a Netflix). Sarà quindi possibile registrare spese di gruppo, che il sistema autonomamente dividerà tra i partecipanti. 
 Il sistema genererà dei resoconti mensili in modo da fornire all’utente un quadro generale delle proprie spese. Inoltre, basandosi sulle spese effettuate dall’inizio del mese verrà data una previsione sul totale speso a fine mese. 
@@ -9,15 +9,15 @@ Alcune funzionalità extra che fornirà il servizio sono una bacheca in cui ogni
 * Mattia Guerzoni (209471) - [mguerzoni](https://github.com/mguerzoni)
 * Mattia Rampazzo (211284) - [mattia-rampazzo](https://github.com/mattia-rampazzo)
 
-## Link Utili 
+## **Link Utili**
 * [Github repository](https://github.com/AlessandroColomboUnitn/MoneyGenius)
 * [Apiary documentation](https://alessandrocolombounitn.docs.apiary.io/#reference)
 
 
 
-# Sezione Generale
+# **Sezione Generale**
 
-## Branching strategy
+## **Branching strategy**
 La strategia di branching adottata dal nostro gruppo è quella del feature branch workflow. Abbiamo ritenuto questa essere la scelta migliore in quanto garantisce efficienza e indipendenza tra i vari branch ed il fatto che come gruppo non abbiamo molta esperienza con git per adottare strategie più complesse.
 
 ## **Definition of Done**
@@ -29,21 +29,21 @@ Una user story verrà considerata "done" se rispetterà i seguenti canoni:
 - La documentazione è stata scritta e revisionata dagli altri membri del team.
 - Il codice è stato integrato nel branch principale della repository GitHub.
 
-## Product Backlog
+## **Product Backlog**
 [Product Backlog](https://docs.google.com/document/d/e/2PACX-1vS32Nsj-cN9a5ei1sRcbKPc0ogD7BvuCtT2lVrv4O6I_2fSYLPS5rq_pYZWb_qWODuNCr2ma6JTJDEk/pub)
 
-# Sezione Sprint #1
+# **Sezione Sprint #1**
 ## **Sprint Goal** 
 Implementazione delle principali funzionalità nella sezione utente singolo. Alla fine di questo sprint l'utente potrà: loggarsi al servizio, impostare il budget mensile, registrare le uscite, creare ed eliminare categorie, assegnare le categorie alle uscite, assegnare parte del budget ad una categoria, visualizzare il budget speso e il budget rimanente (sia totale che per categoria).
 
-## Sprint Backlog
+## **Sprint Backlog**
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
 
-## Testing Table
+## **Testing Table**
 [Testing Table](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
 
-## Sprint review e retrospective
+## **Sprint review e retrospective**
 Durante questo primo sprint abbiamo incontrato diverse difficoltà, le quali sono legate principalmente al fatto che tutti i membri del nostro gruppo avevano poca o nessuna familiarità con le tecnologie e i framework adottati nello sviluppo del progetto. Questo è evidenziato in maniera particolare nel fatto che il numero di ore richiesto per lo sviluppo delle funzionalità di questo sprint è stato sottostimato, in quanto, soprattutto nei primi giorni, molto tempo è stato impiegato per studiare e cercare di capire il funzionamento di questi nuovi strumenti. Alla luce di tutto ciò possiamo dire che per il prossimo sprint dovremmo essere in grado di riuscire a determinare in maniera più precisa il numero di ore da assegnare a ogni singolo task e che grazie alle competenze acquisite lo sviluppo di codice dovrebbe risultare più veloce.
 
-## Product Backlog Refinement
+## **Product Backlog Refinement**
 Durante lo sviluppo delle funzionalità del primo sprint è emersa la necessità di aggiungere una nuova user story: _Eliminare una spesa_, che consente ad un utente di rimuovere una spesa che non è più interessato a tenere salvata.
