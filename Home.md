@@ -6,7 +6,7 @@ Alcune funzionalità extra che fornirà il servizio sono una bacheca in cui ogni
 # **Team Members**
 Alessandro Colombo (209681), [AlessandroColomboUnitn](https://github.com/AlessandroColomboUnitn)\
 Mattia Guerzoni (209471) [mguerzoni](https://github.com/mguerzoni)\
-Mattia Rampazzo (211284) [mattia-rampazzo](https://github.com/mattia-rampazzo)\
+Mattia Rampazzo (211284) [mattia-rampazzo](https://github.com/mattia-rampazzo)
 
 # **Sprint Goal** 
 Implementazione delle principali funzionalità nella sezione utente singolo. Alla fine di questo sprint l'utente potrà: loggarsi al servizio, impostare il budget mensile, registrare le uscite, creare ed eliminare categorie, assegnare le categorie alle uscite, assegnare parte del budget ad una categoria, visualizzare il budget speso e il budget rimanente (sia totale che per categoria).
