@@ -15,8 +15,6 @@ Implementazione delle principali funzionalità nella sezione utente singolo. All
 
 [Apiary documentation](https://alessandrocolombounitn.docs.apiary.io/#reference)
 
-[Test]
-
 # **Definition of Done**
 Una user story verrà considerata "done" se rispetterà i seguenti canoni:
 - Sono soddisfatti i criteri di accettazione della user story
