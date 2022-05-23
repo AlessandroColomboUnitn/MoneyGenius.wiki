@@ -42,3 +42,6 @@ Implementazione delle principali funzionalità nella sezione utente singolo. All
 ## Testing Table
 [Testing Table](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
 
+## Sprint review e retrospective
+Durante questo primo sprint abbiamo incontrato diverse difficoltà, le quali sono legate principalmente al fatto che tutti i membri del nostro gruppo avevano poca o nessuna familiarità con le tecnologie e i framework adottati nello sviluppo del progetto. Questo è evidenziato in maniera particolare nel fatto che il numero di ore richiesto per lo sviluppo delle funzionalità di questo sprint è stato sottostimato, in quanto, soprattutto nei primi giorni, molto tempo è stato impiegato per studiare e cercare di capire il funzionamento di questi nuovi strumenti. Alla luce di tutto ciò possiamo dire che per il prossimo sprint dovremmo essere in grado di riuscire a determinare in maniera più precisa il numero di ore da assegnare a ogni singolo task e che grazie alle competenze acquisite lo sviluppo di codice dovrebbe risultare più veloce.
+
