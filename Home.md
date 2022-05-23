@@ -10,8 +10,9 @@ Alcune funzionalità extra che fornirà il servizio sono una bacheca in cui ogni
 * Mattia Rampazzo (211284) - [mattia-rampazzo](https://github.com/mattia-rampazzo)
 
 ## Link Utili 
+* [Github repository](https://github.com/AlessandroColomboUnitn/MoneyGenius)
 * [Apiary documentation](https://alessandrocolombounitn.docs.apiary.io/#reference)
-* [Testing Table](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
+
 
 
 # Sezione Generale
@@ -28,10 +29,16 @@ Una user story verrà considerata "done" se rispetterà i seguenti canoni:
 - La documentazione è stata scritta e revisionata dagli altri membri del team.
 - Il codice è stato integrato nel branch principale della repository GitHub.
 
-## Sprint Backlog
+## Product Backlog
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
 
 # Sezione Sprint #1
 ## **Sprint Goal** 
 Implementazione delle principali funzionalità nella sezione utente singolo. Alla fine di questo sprint l'utente potrà: loggarsi al servizio, impostare il budget mensile, registrare le uscite, creare ed eliminare categorie, assegnare le categorie alle uscite, assegnare parte del budget ad una categoria, visualizzare il budget speso e il budget rimanente (sia totale che per categoria).
+
+## Sprint Backlog
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
+
+## Testing Table
+[Testing Table](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
 
