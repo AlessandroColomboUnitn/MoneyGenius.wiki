@@ -19,7 +19,9 @@ Alcune funzionalità extra che fornirà il servizio sono una bacheca in cui ogni
 # **Sezione Generale**
 
 ## **Organizzazione Repository**
-
+La repository è stata divisa in due parti: una di frontend e una di backend:
+- Per quanto riguarda il frontend la directory di riferimento è _static_ dove sono presenti i file html e la cartella _script_ contenente il codice JavaScript. I file sono stati modulati per garantire una migliore leggibilità. 
+- La directory di riferimento del backend è invece _app_. La gestione delle routes è contenuta nel file _app/app.js_ mentre le RESTFUL APIs sono divise nelle cartelle _app/api/v1/_ (contenente la prima versione delle API) e _app/api/v2/_ (contenente la seconda versione aggiornata).
 
 ## **Branching strategy**
 La strategia di branching adottata dal nostro gruppo è quella del _feature branch workflow_. Abbiamo ritenuto questa essere la scelta migliore in quanto garantisce efficienza e indipendenza tra i vari branch ed il fatto che come gruppo non abbiamo molta esperienza con git per adottare strategie più complesse.
