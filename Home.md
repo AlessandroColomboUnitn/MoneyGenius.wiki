@@ -89,6 +89,7 @@ Abbiamo comunque incontrato nuove difficoltà che abbiamo dovuto gestire. In par
 # **Sezione finale**
 
 ## **Diagramma infrastrutturale**
+Lo schema architetturale è quello presentato durante le lezioni.
 
 ## **Conclusioni**
 In definitiva, considerando il fatto che nessuno di noi aveva esperienza nello sviluppo di web applications, ci riteniamo più che soddisfatti del risultato ottenuto nel corso di questi due sprint. A nostro avviso il metodo agile è stato di grande aiuto in questo, soprattutto nella scomposizione e organizzazione del lavoro.
