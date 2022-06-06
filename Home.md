@@ -87,22 +87,6 @@ Nella nostra scelta è stata rilevante anche la considerazione di eventuali prob
 ## **Test cases**
 [Test cases](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
 
-## **Sprint review e retrospective**
-Durante questo primo sprint abbiamo incontrato diverse difficoltà, le quali sono legate principalmente al fatto che tutti i membri del nostro gruppo avevano poca o nessuna familiarità con le tecnologie e i framework adottati nello sviluppo del progetto. Questo è evidenziato in maniera particolare nel fatto che il numero di ore richiesto per lo sviluppo delle funzionalità di questo sprint è stato sottostimato, in quanto, soprattutto nei primi giorni, molto tempo è stato impiegato per studiare e cercare di capire il funzionamento di questi nuovi strumenti. Alla luce di tutto ciò possiamo dire che per il prossimo sprint dovremmo essere in grado di riuscire a determinare in maniera più precisa il numero di ore da assegnare a ogni singolo task e che grazie alle competenze acquisite lo sviluppo di codice dovrebbe risultare più veloce.
-
-## **Product Backlog Refinement**
-Durante lo sviluppo delle funzionalità del primo sprint è emersa la necessità di aggiungere due nuove user story:
-- _Eliminare una spesa_ che consente ad un utente di rimuovere una spesa che non è più interessato a tenere salvata.
-- _Modificare budget_ che consente ad un utente di modificare il budget che ha impostato in precedenza.# **Sezione Sprint #1**
-## **Sprint Goal** 
-Implementazione delle principali funzionalità nella sezione utente singolo. Alla fine di questo sprint l'utente potrà: loggarsi al servizio, impostare il budget mensile, registrare le uscite, creare ed eliminare categorie, assegnare le categorie alle uscite, assegnare parte del budget ad una categoria, visualizzare il budget speso e il budget rimanente (sia totale che per categoria).
-
-## **Sprint Backlog**
-[Sprint Backlog](https://docs.google.com/spreadsheets/d/e/2PACX-1vTXl2nhrqFIQHmIPoShf2VIToxwboF9ydi7P1KFmfr3gftjTAVO2Mv9H1RgVJFDkiStRdO01-Pc2nZo/pubhtml)
-
-## **Testing Table**
-[Testing Table](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
-
 ## **Sprint review**
 Nelle discussioni dei daily meeting è emersa sempre più la necessità di modificare l'assegnazione delle tasks per accelerare lo sviluppo del progetto in vista dell'avvicinarsi alla deadline. Per questo motivo abbiamo assegnato a [AlessandroColomboUnitn](https://github.com/AlessandroColomboUnitn) l'intera parte di testing e deploy, mentre [mattia-rampazzo](https://github.com/mattia-rampazzo) si è concentrato nello sviluppo della UI delle ultime funzionalità.
 
