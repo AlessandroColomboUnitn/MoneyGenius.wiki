@@ -47,5 +47,5 @@ Durante questo primo sprint abbiamo incontrato diverse difficoltà, le quali son
 
 ## **Product Backlog Refinement**
 Durante lo sviluppo delle funzionalità del primo sprint è emersa la necessità di aggiungere due nuove user story:
-- _Eliminare una spesa_, che consente ad un utente di rimuovere una spesa che non è più interessato a tenere salvata.
-- _Modificare budget_, che consente ad un utente di modificare il budget che ha impostato in precedenza.
+- _Eliminare una spesa_ che consente ad un utente di rimuovere una spesa che non è più interessato a tenere salvata.
+- _Modificare budget_ che consente ad un utente di modificare il budget che ha impostato in precedenza.
