@@ -82,3 +82,4 @@ Durante lo sviluppo delle funzionalità del secondo sprint è emersa la necessit
 - _Rifiutare un un invito_ che consente ad un utente di rifiutare un invito a partecipare a un gruppo.
 
 ## **Sprint retrospective**
+
