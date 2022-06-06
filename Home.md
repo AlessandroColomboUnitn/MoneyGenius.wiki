@@ -91,7 +91,7 @@ Abbiamo comunque incontrato nuove difficoltà che abbiamo dovuto gestire. In par
 ## **Diagramma infrastrutturale**
 Lo schema architetturale è quello presentato durante le lezioni.
 
-![image](https://user-images.githubusercontent.com/105429787/172221882-3ad2f0fd-9f0d-44ed-bb6f-6360d6a2b64b.png)
+<img width="435" alt="image" src="https://user-images.githubusercontent.com/105429787/172236393-6e0a0e1e-f9ba-42fa-8e86-a6311a6a520a.png">
 
 
 ## **Conclusioni**
