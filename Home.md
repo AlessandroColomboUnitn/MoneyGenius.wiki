@@ -82,7 +82,14 @@ Durante lo sviluppo delle funzionalità del secondo sprint è emersa la necessit
 - _Rifiutare un un invito_ che consente ad un utente di rifiutare un invito a partecipare a un gruppo.
 
 ## **Sprint retrospective**
-Durante questo sprint abbiamo notato un netto miglioramento nella efficienza dello sviluppo delle user stories. Questo è legato principalmente alla confidenza che il gruppo ha acquisito con le tecnologie utilizzate. Nello specifico abbiamo notato un grosso miglioramento nell'utilizzo di git e Github per l'integrazione e sincronizzazione dei nostri lavori. Nonostante questo sono state incontrate nuove difficoltà che siamo riusciti a gestire. In particolare la fase di testing è stata problematica poichè richiedeva un periodo di familiarizzazione con il modulo jest. Per evitare di sottrarre troppo tempo a tutto il team abbiamo deciso di delegare tutto il lavoro a un membro. A parte questa eccezione abbiamo sempre cercato di attenerci alle pratiche del modello agile. Infatti, in un ipotetico sprint #3, prevederemmo che anche il resto del team familiarizzi con jest e sia in grado di effettuare la fase di testing.
+Durante questo sprint abbiamo notato un netto miglioramento nella efficienza dello sviluppo delle user stories. Questo è legato principalmente alla confidenza che il gruppo ha acquisito con le tecnologie utilizzate. Nello specifico abbiamo notato un grosso miglioramento nell'utilizzo di git e Github per l'integrazione e sincronizzazione dei nostri lavori.
+Abbiamo comunque incontrato nuove difficoltà che abbiamo dovuto gestire. In particolare la fase di testing è stata problematica poichè richiedeva un periodo di familiarizzazione con il modulo jest. Per evitare di sottrarre troppo tempo a tutto il team abbiamo deciso di delegare tutto il lavoro a un membro. A parte questa eccezione siamo stati sempre in grado di attenerci alle pratiche del modello agile. Infatti, in un ipotetico sprint #3, prevederemmo che anche il resto del team familiarizzi con jest e sia in grado di effettuare la fase di testing.
 
 
 # **Sezione finale**
+
+## **Diagramma infrastrutturale**
+
+## **Conclusioni**
+In definitiva, considerando il fatto che nessuno di noi aveva esperienza nello sviluppo di web applications, ci riteniamo più che soddisfatti del risultato ottenuto nel corso di questi due sprint. A nostro avviso il metodo agile è stato di grande aiuto in questo, soprattutto nella scomposizione e organizzazione del lavoro.
+Complessivamente il gruppo ha lavorato in modo fluido e collaborativo, la buona comunicazione e il continuo confronto tra di noi ha aiutato a trovare soluzioni nei momenti di stallo.
