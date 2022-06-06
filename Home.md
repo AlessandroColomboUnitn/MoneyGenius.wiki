@@ -18,8 +18,11 @@ Alcune funzionalità extra che fornirà il servizio sono una bacheca in cui ogni
 
 # **Sezione Generale**
 
+## **Organizzazione Repository**
+
+
 ## **Branching strategy**
-La strategia di branching adottata dal nostro gruppo è quella del feature branch workflow. Abbiamo ritenuto questa essere la scelta migliore in quanto garantisce efficienza e indipendenza tra i vari branch ed il fatto che come gruppo non abbiamo molta esperienza con git per adottare strategie più complesse.
+La strategia di branching adottata dal nostro gruppo è quella del _feature branch workflow_. Abbiamo ritenuto questa essere la scelta migliore in quanto garantisce efficienza e indipendenza tra i vari branch ed il fatto che come gruppo non abbiamo molta esperienza con git per adottare strategie più complesse.
 
 ## **Definition of Done**
 Una user story verrà considerata "done" se rispetterà i seguenti canoni:
