@@ -73,7 +73,7 @@ Nella nostra scelta è stata rilevante anche la considerazione di eventuali prob
 [Test cases](https://docs.google.com/spreadsheets/d/e/2PACX-1vR3aR_HqMzl2B5MsGdo-YLIOICZQg4V6jxcoenPc_otEwSoZOsJyOw2D8rPYlAnD-M7gAtxkRAdk7Al/pubhtml)
 
 ## **Sprint review**
-Nelle discussioni dei daily meeting è emersa sempre più la necessità di modificare l'assegnazione delle tasks per accelerare lo sviluppo del progetto in vista dell'avvicinarsi alla deadline. Per questo motivo abbiamo assegnato a [AlessandroColomboUnitn](https://github.com/AlessandroColomboUnitn) l'intera parte di testing e deploy, mentre [mattia-rampazzo](https://github.com/mattia-rampazzo) si è concentrato nello sviluppo della UI delle ultime funzionalità. Inoltre è stato deciso di escludere l'implementazione delle ultime due user stories in favore della realizzazione di un prodotto con meno funzionalità ma completo e di qualità.
+Nelle discussioni dei daily meeting è emersa sempre più la necessità di modificare l'assegnazione delle tasks per accelerare lo sviluppo del progetto in vista dell'avvicinarsi alla deadline. Per questo motivo abbiamo assegnato a [AlessandroColomboUnitn](https://github.com/AlessandroColomboUnitn) l'intera parte di testing e deploy, mentre [mattia-rampazzo](https://github.com/mattia-rampazzo) si è concentrato nello sviluppo della UI delle ultime funzionalità. Inoltre è stato deciso di escludere l'implementazione delle ultime due user stories in favore della realizzazione di un prodotto con meno funzionalità ma completo e di qualità. La realizzazione di queste funzionalità e lasciata a futuri sprint.
 
 ## **Product Backlog Refinement**
 Durante lo sviluppo delle funzionalità del secondo sprint è emersa la necessità di aggiungere le seguenti user story al product backlog:
@@ -90,6 +90,8 @@ Abbiamo comunque incontrato nuove difficoltà che abbiamo dovuto gestire. In par
 
 ## **Diagramma infrastrutturale**
 Lo schema architetturale è quello presentato durante le lezioni.
+![image](https://user-images.githubusercontent.com/105429787/172221882-3ad2f0fd-9f0d-44ed-bb6f-6360d6a2b64b.png)
+
 
 ## **Conclusioni**
 In definitiva, considerando il fatto che nessuno di noi aveva esperienza nello sviluppo di web applications, ci riteniamo più che soddisfatti del risultato ottenuto nel corso di questi due sprint. A nostro avviso il metodo agile è stato di grande aiuto in questo, soprattutto nella scomposizione e organizzazione del lavoro.
